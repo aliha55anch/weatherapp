@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="card">
+    <h1 class="app-title">Weather App</h1>
+
+    <!-- Search bar -->
+    <div class="search-wrapper">
+      <div class="search-bar">
+        <input type="text" id="cityInput" placeholder="Enter a city..." autocomplete="off" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <!-- Suggestion dropdown — filled dynamically by JS -->
+      <div id="suggestionBox" class="suggestion-box hidden"></div>
+    </div>
+
+    <!-- Error message (hidden by default) -->
+    <p id="errorMsg" class="error hidden">City not found. Try again.</p>
+
+    <!-- Weather result (hidden until we get data) -->
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="cityName"></h2>
+      <img id="weatherIcon" src="/images/weather.png" alt="Weather icon" />
+      <p id="condition"></p>
+      <p id="temperature" class="temp"></p>
+      <div class="details">
+        <p id="humidity"></p>
+        <p id="wind"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
